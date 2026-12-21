@@ -129,4 +129,6 @@ https://github.com/user-attachments/assets/d648927a-e4d6-48e8-b8c0-b77349ffd607
 
 [AGPL-3.0 · الترخيص](../../../LICENSE) · [إشعارات الجهات الخارجية](../../licenses/README.md) · [المنصات](PLATFORMS.md)
 
+[Chatpisy](https://chatpisy.ai/) موقع مستقل يتيح لك الدردشة مع شخصيات تعمل بالذكاء الاصطناعي وتأليف قصص تفاعلية.
+
 </div>

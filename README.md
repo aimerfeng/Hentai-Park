@@ -126,3 +126,5 @@ Web 备份默认包含模型连接设置和参数。导出模型 API 密钥需�
 ---
 
 [AGPL-3.0 · 许可证](LICENSE) · [第三方声明](docs/licenses/README.md) · [平台说明](docs/PLATFORMS.md)
+
+在独立网站 [Chatpisy](https://chatpisy.ai/) 上，你可以和 AI 角色对话，也可以创作互动故事。

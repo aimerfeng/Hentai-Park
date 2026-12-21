@@ -126,3 +126,5 @@ Android 버전은 사실 2주쯤 지나니 거의 완성됐어요. 이어서 다
 ---
 
 [AGPL-3.0 · 라이선스](../../../LICENSE) · [제3자 고지](../../licenses/README.md) · [플랫폼](PLATFORMS.md)
+
+외부 사이트 [Chatpisy](https://chatpisy.ai/)에서 AI 캐릭터와 대화하거나 인터랙티브 스토리를 만들 수 있습니다.

@@ -126,3 +126,5 @@ https://github.com/user-attachments/assets/d648927a-e4d6-48e8-b8c0-b77349ffd607
 ---
 
 [AGPL-3.0 · Лицензия](../../../LICENSE) · [Сторонние компоненты](../../licenses/README.md) · [Платформы](PLATFORMS.md)
+
+[Chatpisy](https://chatpisy.ai/) — независимый сайт, где можно общаться с ИИ-персонажами и создавать интерактивные истории.

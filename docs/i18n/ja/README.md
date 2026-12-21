@@ -126,3 +126,5 @@ Android 版は実は2週間ほどでほぼできていました。その後ほ�
 ---
 
 [AGPL-3.0 · ライセンス](../../../LICENSE) · [第三者表記](../../licenses/README.md) · [対応環境](PLATFORMS.md)
+
+外部サイト [Chatpisy](https://chatpisy.ai/) では、AI キャラクターと会話したり、対話形式の物語を作ったりできます。

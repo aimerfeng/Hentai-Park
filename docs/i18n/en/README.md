@@ -126,3 +126,5 @@ If you run into a problem, please open an [issue](https://github.com/twobirdsfly
 ---
 
 [AGPL-3.0 · License](../../../LICENSE) · [Third-party notices](../../licenses/README.md) · [Platforms](PLATFORMS.md)
+
+[Chatpisy](https://chatpisy.ai/) is an independent site where you can chat with AI characters and write interactive stories.

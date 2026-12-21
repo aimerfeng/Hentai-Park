@@ -126,3 +126,5 @@ Android 版其實兩週左右就寫得差不多了，原本打算接著適配其
 ---
 
 [AGPL-3.0 · 授權條款](../../../LICENSE) · [第三方聲明](../../licenses/README.md) · [平台說明](PLATFORMS.md)
+
+在獨立網站 [Chatpisy](https://chatpisy.ai/) 上，你可以與 AI 角色對話，也可以創作互動故事。

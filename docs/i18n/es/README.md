@@ -126,3 +126,5 @@ Si os encontráis algún fallo, podéis abrir un [issue](https://github.com/twob
 ---
 
 [AGPL-3.0 · Licencia](../../../LICENSE) · [Avisos de terceros](../../licenses/README.md) · [Plataformas](PLATFORMS.md)
+
+[Chatpisy](https://chatpisy.ai/) es un sitio independiente donde puedes conversar con personajes de IA y crear historias interactivas.
